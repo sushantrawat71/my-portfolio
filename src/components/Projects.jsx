@@ -1,7 +1,7 @@
 export default function Projects() {
   return (
-    <section className="section" id="projects" aria-labelledby="projects-title">
-      <div className="container reveal">
+    <section className="section portfolio-section" id="projects" aria-labelledby="projects-title">
+      <div className="container reveal section-content">
         <p className="section-kicker">{"Selected work"}</p>
         <h2 className="section-title" id="projects-title">
           {"Projects"}

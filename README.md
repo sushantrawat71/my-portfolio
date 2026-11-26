@@ -12,6 +12,12 @@ npm install
 npm run dev
 ```
 
+In a second terminal, start the contact API:
+
+```sh
+npm run start:server
+```
+
 Open the localhost URL printed in the terminal. Use Vite instead of opening index.html directly or using Live Server.
 
 ## Folder structure
@@ -48,7 +54,7 @@ Edit section content in src/components, skills in src/data/skills.js, and styles
 
 ## Contact form
 
-Copy .env.example to .env.local and set VITE_WEB3FORMS_ACCESS_KEY to your Web3Forms access key. Restart Vite after changing it and rebuild for deployment. VITE_ variables are public browser configuration: use only the client-facing form key, never private credentials. Without a key the form validates fields and explains that sending is not configured.
+The contact form sends messages through the Express API. Set `EMAIL_USER` and a valid Gmail App Password in `.env` before starting the API. Do not use your normal Gmail password or expose these values in frontend/Vite variables.
 
 Existing content and placeholders are preserved, including the email address, project links, and experience placeholder.
 
